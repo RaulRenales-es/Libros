@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 13 (no incluir en lab-13.zip)
+# Solucionario · Laboratorio 13
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK. Hay 229 filas de PC-CONTA03, 168 de DC01, 10 de Terminal Services de FS01 y 56 del Security de FS01.
 
