@@ -58,28 +58,28 @@ en el libro.
 | 01 | [📁 Laboratorio 01](./lab-01.zip) | [📁 Solución 01](./solucionario_lab-01.md)
 | 02 | [📁 Laboratorio 02](./lab-02.zip) | [📁 Solución 02](./solucionario_lab-02.md)
 | 03 | [📁 Laboratorio 03](./lab-03.zip) | [📁 Solución 03](./solucionario_lab-03.md)
-| 04 | [📁 Laboratorio 04](./lab-04/) |
-| 05 | [📁 Laboratorio 05](./lab-05/) |
-| 06 | [📁 Laboratorio 06](./lab-06/) |
-| 07 | [📁 Laboratorio 07](./lab-07/) |
-| 08 | [📁 Laboratorio 08](./lab-08/) |
-| 09 | [📁 Laboratorio 09](./lab-09/) |
-| 10 | [📁 Laboratorio 10](./lab-10/) |
-| 11 | [📁 Laboratorio 11](./lab-11/) |
-| 12 | [📁 Laboratorio 12](./lab-12/) |
-| 13 | [📁 Laboratorio 13](./lab-13/) |
-| 14 | [📁 Laboratorio 14](./lab-14/) |
-| 15 | [📁 Laboratorio 15](./lab-15/) |
-| 16 | [📁 Laboratorio 16](./lab-16/) |
-| 17 | [📁 Laboratorio 17](./lab-17/) |
-| 18 | [📁 Laboratorio 18](./lab-18/) |
-| 19 | [📁 Laboratorio 19](./lab-19/) |
-| 20 | [📁 Laboratorio 20](./lab-20/) |
-| 21 | [📁 Laboratorio 21](./lab-21/) |
-| 22 | [📁 Laboratorio 22](./lab-22/) |
-| 23 | [📁 Laboratorio 23](./lab-23/) |
-| 24 | [📁 Laboratorio 24](./lab-24/) |
-| 25 | [📁 Laboratorio 25](./lab-25/) |
+| 04 | [📁 Laboratorio 04](./lab-04.zip) | [📁 Solución 04](./solucionario_lab-04.md)
+| 05 | [📁 Laboratorio 05](./lab-05.zip) | [📁 Solución 05](./solucionario_lab-05.md)
+| 06 | [📁 Laboratorio 06](./lab-06.zip) | [📁 Solución 06](./solucionario_lab-06.md)
+| 07 | [📁 Laboratorio 07](./lab-07.zip) | [📁 Solución 07](./solucionario_lab-07.md)
+| 08 | [📁 Laboratorio 08](./lab-08.zip) | [📁 Solución 08](./solucionario_lab-08.md)
+| 09 | [📁 Laboratorio 09](./lab-09.zip) | [📁 Solución 09](./solucionario_lab-09.md)
+| 10 | [📁 Laboratorio 10](./lab-10.zip) | [📁 Solución 10](./solucionario_lab-10.md)
+| 11 | [📁 Laboratorio 11](./lab-11.zip) | [📁 Solución 11](./solucionario_lab-11.md)
+| 12 | [📁 Laboratorio 12](./lab-12.zip) | [📁 Solución 12](./solucionario_lab-12.md)
+| 13 | [📁 Laboratorio 13](./lab-13.zip) | [📁 Solución 13](./solucionario_lab-13.md)
+| 14 | [📁 Laboratorio 14](./lab-14.zip) | [📁 Solución 14](./solucionario_lab-14.md)
+| 15 | [📁 Laboratorio 15](./lab-15.zip) | [📁 Solución 15](./solucionario_lab-15.md)
+| 16 | [📁 Laboratorio 16](./lab-16.zip) | [📁 Solución 16](./solucionario_lab-16.md)
+| 17 | [📁 Laboratorio 17](./lab-17.zip) | [📁 Solución 17](./solucionario_lab-17.md)
+| 18 | [📁 Laboratorio 18](./lab-18.zip) | [📁 Solución 18](./solucionario_lab-18.md)
+| 19 | [📁 Laboratorio 19](./lab-19.zip) | [📁 Solución 19](./solucionario_lab-19.md)
+| 20 | [📁 Laboratorio 20](./lab-20.zip) | [📁 Solución 20](./solucionario_lab-20.md)
+| 21 | [📁 Laboratorio 21](./lab-21.zip) | [📁 Solución 21](./solucionario_lab-21.md)
+| 22 | [📁 Laboratorio 22](./lab-22.zip) | [📁 Solución 22](./solucionario_lab-22.md)
+| 23 | [📁 Laboratorio 23](./lab-23.zip) | [📁 Solución 23](./solucionario_lab-23.md)
+| 24 | [📁 Laboratorio 24](./lab-24.zip) | [📁 Solución 24](./solucionario_lab-24.md)
+| 25 | [📁 Laboratorio 25](./lab-25.zip) | [📁 Solución 25](./solucionario_lab-25.md)
 
 ---
 
