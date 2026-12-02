@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 3 (no incluir en lab-03.zip)
+# Solucionario · Laboratorio 3 
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK en los siete ficheros. El SHA-256 de cada volcado coincide con el de MANIFIESTO.txt.
 
