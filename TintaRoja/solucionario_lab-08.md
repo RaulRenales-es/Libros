@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 8 (no incluir en lab-08.zip)
+# Solucionario · Laboratorio 8
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK. Con transacciones hay 23 ShellBags; sin ellas, 13.
 
