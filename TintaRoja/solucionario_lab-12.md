@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 12 (no incluir en lab-12.zip)
+# Solucionario · Laboratorio 12 
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK.
 
