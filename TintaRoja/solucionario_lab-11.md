@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 11 (no incluir en lab-11.zip)
+# Solucionario · Laboratorio 11 
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK. La Shimcache de la colmena tiene 304 entradas y la de la memoria, 319.
 
