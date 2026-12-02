@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 15 (no incluir en lab-15.zip)
+# Solucionario · Laboratorio 15 
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK. Hay 1 fila de RBCmd, 8 LNK, 15 entradas de Jump Lists y 467 filas del extracto de la `$MFT`.
 
