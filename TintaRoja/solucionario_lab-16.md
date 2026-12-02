@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 16 (no incluir en lab-16.zip)
+# Solucionario · Laboratorio 16 
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK. Hay 26 URL, 320 visitas (del 26/10 a las 07:35 al 04/11 a las 09:11), una descarga y una cadena de URL.
 
