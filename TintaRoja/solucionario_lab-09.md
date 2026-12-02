@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 9 (no incluir en lab-09.zip)
+# Solucionario · Laboratorio 9
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK. Los volcados tienen 39 filas de RECmd, 14 eventos 1006 y 15 LNK.
 
