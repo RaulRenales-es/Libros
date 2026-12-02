@@ -53,9 +53,9 @@ Cada laboratorio dispone de su propio directorio, en el que encontrarás
 los materiales necesarios para realizar las actividades propuestas
 en el libro.
 
-| Laboratorio | Acceso a los recursos |
-| :---: | :--- |
-| 01 | [📁 Laboratorio 01](./lab-01/) |
+| Laboratorio | Acceso a los recursos | Solución |
+| :---: | :--- | :--- |
+| 01 | [📁 Laboratorio 01](./lab-01.zip) | [📁 Solución 01](./solucionario_lab-01.md)
 | 02 | [📁 Laboratorio 02](./lab-02/) |
 | 03 | [📁 Laboratorio 03](./lab-03/) |
 | 04 | [📁 Laboratorio 04](./lab-04/) |
