@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 2 (no incluir en lab-02.zip)
+# Solucionario · Laboratorio 2 
 
 **1. Preparación de la estación.** Respuesta abierta. Debe incluir la zona horaria UTC, las máquinas sin red, los discos separados, las instantáneas limpias y la versión y el hash de cada herramienta.
 
