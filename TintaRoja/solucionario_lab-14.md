@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 14 (no incluir en lab-14.zip)
+# Solucionario · Laboratorio 14
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK. Hayabusa tiene 158 alertas de todos los niveles, Chainsaw 30 detecciones en 24 eventos y el CSV de PowerShell 117 eventos.
 
