@@ -1,6 +1,6 @@
 # Solucionario · Laboratorio 25 · Caso final: Distribuidora Cantábrica de Prensa
 
-Material: `lab-25.zip` (volcados CB-01 a CB-04, `MANIFIESTO.txt`, `SHA256SUMS.txt` y `CADENA_CUSTODIA.txt`), capítulo 25 y resultados del caso Meridiano. **No incluir este solucionario en el ZIP del alumno.**
+Material: `lab-25.zip` (volcados CB-01 a CB-04, `MANIFIESTO.txt`, `SHA256SUMS.txt` y `CADENA_CUSTODIA.txt`), capítulo 25 y resultados del caso Meridiano.
 
 Este laboratorio admite distintas metodologías, pero las conclusiones deben ser reproducibles a partir de los volcados. Lo que sigue son los hallazgos esperados, textos modelo y criterios para corregir. Todas las horas están en UTC; la hora peninsular de noviembre es UTC+1. Las evidencias son sintéticas y los esquemas de exportación, didácticos: no constituyen una pericia real.
 
