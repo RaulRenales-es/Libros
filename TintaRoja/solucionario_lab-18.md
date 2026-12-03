@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 18 
+# Solucionario · Laboratorio 18 (no incluir en lab-18.zip)
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK. Hay 37 entradas de Autoruns, 9 filas de claves Run, 463 eventos de TaskScheduler de FS01, 27 servicios y 151 eventos del System de DC01.
 

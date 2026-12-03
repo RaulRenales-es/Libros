@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 7 
+# Solucionario · Laboratorio 7 (no incluir en lab-07.zip)
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK y los hashes coinciden con MANIFIESTO.txt. El CSV de RECmd tiene 224 filas.
 

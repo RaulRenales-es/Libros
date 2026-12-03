@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 6 
+# Solucionario · Laboratorio 6 (no incluir en lab-06.zip)
 
 **1. Instantáneas de EV-01.** Hay **una** (Store 1): identificador `6f1c3e2a-8b41-4d7e-a2c5-1e9f0b7d3a64`, creada el **01/11/2026 a las 22:14:09.4182023 UTC** (23:14 en Valencia, domingo por la noche).
 - **Quién la creó:** Restaurar sistema. Es el punto de restauración n.º 14, «Windows Modules Installer», de tipo APPLICATION_INSTALL, creado por `TrustedInstaller.exe` durante la instalación de la acumulativa KB5068861 (CBS.log de 21:41 a 22:31).

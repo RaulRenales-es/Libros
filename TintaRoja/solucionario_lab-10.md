@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 10 
+# Solucionario · Laboratorio 10 (no incluir en lab-10.zip)
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK. Hay 119 ficheros de Prefetch y 727 ejecuciones en la línea temporal.
 

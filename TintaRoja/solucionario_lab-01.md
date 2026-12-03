@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 1
+# Solucionario · Laboratorio 1 (no incluir en lab-01.zip)
 
 **2. Orden de recogida.**
 - **PC-CONTA03:** primero el estado previo y las fotos, después el aislamiento de red sin apagar, la memoria, el triaje y por último la imagen en frío.

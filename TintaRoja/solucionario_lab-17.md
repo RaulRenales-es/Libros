@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 17
+# Solucionario · Laboratorio 17 (no incluir en lab-17.zip)
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK. El listado tiene 543 mensajes (bandeja de entrada, enviados y eliminados) del 15/10 al 04/11. El 02/11 llegaron 34 a la bandeja de entrada, «una treintena».
 

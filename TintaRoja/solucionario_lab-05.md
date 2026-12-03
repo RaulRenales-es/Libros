@@ -1,4 +1,4 @@
-# Solucionario · Laboratorio 5
+# Solucionario · Laboratorio 5 (no incluir en lab-05.zip)
 
 **0. Comprobación previa.** `sha256sum -c SHA256SUMS.txt` da OK y los hashes coinciden con MANIFIESTO.txt.
 
