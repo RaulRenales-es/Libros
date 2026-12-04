@@ -53,31 +53,31 @@ Cada laboratorio dispone de un paquete de recursos y una solución comentada. Lo
 
 | Laboratorio | Actividad | Acceso a los recursos | Solución |
 | :---: | :--- | :--- | :--- |
-| 01 | El plan de preservación | [📁 Laboratorio 01](./lab-01.zip) | [📄 Solución 01](./solucionario_lab-01.md) |
-| 02 | El inventario del tenant | [📁 Laboratorio 02](./lab-02.zip) | [📄 Solución 02](./solucionario_lab-02.md) |
-| 03 | Montar el laboratorio y cargar los primeros registros | [📁 Laboratorio 03](./lab-03.zip) | [📄 Solución 03](./solucionario_lab-03.md) |
-| 04 | Adquirir y comprobar la completitud | [📁 Laboratorio 04](./lab-04.zip) | [📄 Solución 04](./solucionario_lab-04.md) |
-| 05 | La vida normal de Inés y la línea que no encaja | [📁 Laboratorio 05](./lab-05.zip) | [📄 Solución 05](./solucionario_lab-05.md) |
-| 06 | Seguir la sesión robada | [📁 Laboratorio 06](./lab-06.zip) | [📄 Solución 06](./solucionario_lab-06.md) |
-| 07 | Los métodos de autenticación | [📁 Laboratorio 07](./lab-07.zip) | [📄 Solución 07](./solucionario_lab-07.md) |
-| 08 | Leer el acceso condicional | [📁 Laboratorio 08](./lab-08.zip) | [📄 Solución 08](./solucionario_lab-08.md) |
-| 09 | La auditoría de Entra ID y el help desk | [📁 Laboratorio 09](./lab-09.zip) | [📄 Solución 09](./solucionario_lab-09.md) |
-| 10 | El dispositivo fantasma | [📁 Laboratorio 10](./lab-10.zip) | [📄 Solución 10](./solucionario_lab-10.md) |
-| 11 | La aplicación del atacante | [📁 Laboratorio 11](./lab-11.zip) | [📄 Solución 11](./solucionario_lab-11.md) |
-| 12 | Lo que hizo la aplicación | [📁 Laboratorio 12](./lab-12.zip) | [📄 Solución 12](./solucionario_lab-12.md) |
-| 13 | Desmontar AuditData | [📁 Laboratorio 13](./lab-13.zip) | [📄 Solución 13](./solucionario_lab-13.md) |
-| 14 | Las reglas del atacante | [📁 Laboratorio 14](./lab-14.zip) | [📄 Solución 14](./solucionario_lab-14.md) |
-| 15 | Qué leyó el atacante | [📁 Laboratorio 15](./lab-15.zip) | [📄 Solución 15](./solucionario_lab-15.md) |
-| 16 | El dominio parecido | [📁 Laboratorio 16](./lab-16.zip) | [📄 Solución 16](./solucionario_lab-16.md) |
-| 17 | Recuperar lo borrado | [📁 Laboratorio 17](./lab-17.zip) | [📄 Solución 17](./solucionario_lab-17.md) |
-| 18 | La exfiltración de SharePoint | [📁 Laboratorio 18](./lab-18.zip) | [📄 Solución 18](./solucionario_lab-18.md) |
-| 19 | Los mensajes del atacante en Teams | [📁 Laboratorio 19](./lab-19.zip) | [📄 Solución 19](./solucionario_lab-19.md) |
-| 20 | Lo que Microsoft sabía | [📁 Laboratorio 20](./lab-20.zip) | [📄 Solución 20](./solucionario_lab-20.md) |
-| 21 | El barrido | [📁 Laboratorio 21](./lab-21.zip) | [📄 Solución 21](./solucionario_lab-21.md) |
-| 22 | El plan de contención | [📁 Laboratorio 22](./lab-22.zip) | [📄 Solución 22](./solucionario_lab-22.md) |
-| 23 | La pared | [📁 Laboratorio 23](./lab-23.zip) | [📄 Solución 23](./solucionario_lab-23.md) |
-| 24 | El informe | [📁 Laboratorio 24](./lab-24.zip) | [📄 Solución 24](./solucionario_lab-24.md) |
-| 25 | Vega Baja | [📁 Laboratorio 25](./lab-25.zip) | [📄 Solución 25](./solucionario_lab-25.md) |
+| 01 | El plan de preservación | [📁 Laboratorio 01](./lab-01.zip) | [📄 Solución 01](./solucion_lab-01.md) |
+| 02 | El inventario del tenant | [📁 Laboratorio 02](./lab-02.zip) | [📄 Solución 02](./solucion_lab-02.md) |
+| 03 | Montar el laboratorio y cargar los primeros registros | [📁 Laboratorio 03](./lab-03.zip) | [📄 Solución 03](./solucion_lab-03.md) |
+| 04 | Adquirir y comprobar la completitud | [📁 Laboratorio 04](./lab-04.zip) | [📄 Solución 04](./solucion_lab-04.md) |
+| 05 | La vida normal de Inés y la línea que no encaja | [📁 Laboratorio 05](./lab-05.zip) | [📄 Solución 05](./solucion_lab-05.md) |
+| 06 | Seguir la sesión robada | [📁 Laboratorio 06](./lab-06.zip) | [📄 Solución 06](./solucion_lab-06.md) |
+| 07 | Los métodos de autenticación | [📁 Laboratorio 07](./lab-07.zip) | [📄 Solución 07](./solucion_lab-07.md) |
+| 08 | Leer el acceso condicional | [📁 Laboratorio 08](./lab-08.zip) | [📄 Solución 08](./solucion_lab-08.md) |
+| 09 | La auditoría de Entra ID y el help desk | [📁 Laboratorio 09](./lab-09.zip) | [📄 Solución 09](./solucion_lab-09.md) |
+| 10 | El dispositivo fantasma | [📁 Laboratorio 10](./lab-10.zip) | [📄 Solución 10](./solucion_lab-10.md) |
+| 11 | La aplicación del atacante | [📁 Laboratorio 11](./lab-11.zip) | [📄 Solución 11](./solucion_lab-11.md) |
+| 12 | Lo que hizo la aplicación | [📁 Laboratorio 12](./lab-12.zip) | [📄 Solución 12](./solucion_lab-12.md) |
+| 13 | Desmontar AuditData | [📁 Laboratorio 13](./lab-13.zip) | [📄 Solución 13](./solucion_lab-13.md) |
+| 14 | Las reglas del atacante | [📁 Laboratorio 14](./lab-14.zip) | [📄 Solución 14](./solucion_lab-14.md) |
+| 15 | Qué leyó el atacante | [📁 Laboratorio 15](./lab-15.zip) | [📄 Solución 15](./solucion_lab-15.md) |
+| 16 | El dominio parecido | [📁 Laboratorio 16](./lab-16.zip) | [📄 Solución 16](./solucion_lab-16.md) |
+| 17 | Recuperar lo borrado | [📁 Laboratorio 17](./lab-17.zip) | [📄 Solución 17](./solucion_lab-17.md) |
+| 18 | La exfiltración de SharePoint | [📁 Laboratorio 18](./lab-18.zip) | [📄 Solución 18](./solucion_lab-18.md) |
+| 19 | Los mensajes del atacante en Teams | [📁 Laboratorio 19](./lab-19.zip) | [📄 Solución 19](./solucion_lab-19.md) |
+| 20 | Lo que Microsoft sabía | [📁 Laboratorio 20](./lab-20.zip) | [📄 Solución 20](./solucion_lab-20.md) |
+| 21 | El barrido | [📁 Laboratorio 21](./lab-21.zip) | [📄 Solución 21](./solucion_lab-21.md) |
+| 22 | El plan de contención | [📁 Laboratorio 22](./lab-22.zip) | [📄 Solución 22](./solucion_lab-22.md) |
+| 23 | La pared | [📁 Laboratorio 23](./lab-23.zip) | [📄 Solución 23](./solucion_lab-23.md) |
+| 24 | El informe | [📁 Laboratorio 24](./lab-24.zip) | [📄 Solución 24](./solucion_lab-24.md) |
+| 25 | Vega Baja | [📁 Laboratorio 25](./lab-25.zip) | [📄 Solución 25](./solucion_lab-25.md) |
 
 Los laboratorios 1 a 24 siguen el caso Azahar. El laboratorio 25, **Vega Baja**, es un caso independiente que deberás resolver aplicando lo aprendido.
 
