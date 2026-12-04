@@ -5,7 +5,7 @@
 **Autor: Raúl Renales Agüero**
 
 ![DFIR](https://img.shields.io/badge/Disciplina-DFIR-blue)
-![Windows](https://img.shields.io/badge/Sistema-Windows-0078D6)
+![Linux](https://img.shields.io/badge/Sistema-Windows-0078D6)
 ![Laboratorios](https://img.shields.io/badge/Laboratorios-25-green)
 ![Nivel](https://img.shields.io/badge/Nivel-Iniciación%20a%20Avanzado-orange)
 ![Idioma](https://img.shields.io/badge/Idioma-Español-red)
