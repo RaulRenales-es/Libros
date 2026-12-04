@@ -59,36 +59,32 @@ solución comentada independiente.
 
 |Laboratorio|Tema|Acceso a los recursos|Solución|
 |:-:|-|-|-|
-|01|Método antes que comandos|[📁 Laboratorio 01](./lab-01.zip)|[📄 Solución 01](./solucionario_lab-01.md)|
-|02|El laboratorio|[📁 Laboratorio 02](./lab-02.zip)|[📄 Solución 02](./solucionario_lab-02.md)|
-|03|Respuesta en vivo|[📁 Laboratorio 03](./lab-03.zip)|[📄 Solución 03](./solucionario_lab-03.md)|
-|04|Adquisición|[📁 Laboratorio 04](./lab-04.zip)|[📄 Solución 04](./solucionario_lab-04.md)|
-|05|ext4 a fondo|[📁 Laboratorio 05](./lab-05.zip)|[📄 Solución 05](./solucionario_lab-05.md)|
-|06|XFS y LVM|[📁 Laboratorio 06](./lab-06.zip)|[📄 Solución 06](./solucionario_lab-06.md)|
-|07|Borrados, diario y línea temporal|[📁 Laboratorio 07](./lab-07.zip)|[📄 Solución 07](./solucionario_lab-07.md)|
-|08|syslog y rsyslog|[📁 Laboratorio 08](./lab-08.zip)|[📄 Solución 08](./solucionario_lab-08.md)|
-|09|journald|[📁 Laboratorio 09](./lab-09.zip)|[📄 Solución 09](./solucionario_lab-09.md)|
-|10|Inicios de sesión|[📁 Laboratorio 10](./lab-10.zip)|[📄 Solución 10](./solucionario_lab-10.md)|
-|11|auditd|[📁 Laboratorio 11](./lab-11.zip)|[📄 Solución 11](./solucionario_lab-11.md)|
-|12|Historiales y artefactos de usuario|[📁 Laboratorio 12](./lab-12.zip)|[📄 Solución 12](./solucionario_lab-12.md)|
-|13|SSH a fondo|[📁 Laboratorio 13](./lab-13.zip)|[📄 Solución 13](./solucionario_lab-13.md)|
-|14|La puerta web|[📁 Laboratorio 14](./lab-14.zip)|[📄 Solución 14](./solucionario_lab-14.md)|
-|15|Escalada de privilegios e integridad|[📁 Laboratorio 15](./lab-15.zip)|[📄 Solución 15](./solucionario_lab-15.md)|
-|16|Persistencia|[📁 Laboratorio 16](./lab-16.zip)|[📄 Solución 16](./solucionario_lab-16.md)|
-|17|Rootkits|[📁 Laboratorio 17](./lab-17.zip)|[📄 Solución 17](./solucionario_lab-17.md)|
-|18|Contenedores|[📁 Laboratorio 18](./lab-18.zip)|[📄 Solución 18](./solucionario_lab-18.md)|
-|19|La base de datos del MES y las copias que no se dejaron borrar|[📁 Laboratorio 19](./lab-19.zip)|[📄 Solución 19](./solucionario_lab-19.md)|
-|20|Antiforense|[📁 Laboratorio 20](./lab-20.zip)|[📄 Solución 20](./solucionario_lab-20.md)|
-|21|La memoria con Volatility 3|[📁 Laboratorio 21](./lab-21.zip)|[📄 Solución 21](./solucionario_lab-21.md)|
-|22|La red|[📁 Laboratorio 22](./lab-22.zip)|[📄 Solución 22](./solucionario_lab-22.md)|
-|23|La supertimeline|[📁 Laboratorio 23](./lab-23.zip)|[📄 Solución 23](./solucionario_lab-23.md)|
-|24|El informe|[📁 Laboratorio 24](./lab-24.zip)|[📄 Solución 24](./solucionario_lab-24.md)|
-|25|Caso final|[📁 Laboratorio 25](./lab-25.zip)|[📄 Solución 25](./solucionario_lab-25.md)|
+|01|Método antes que comandos|[📁 Laboratorio 01](./lab-01.zip)|[📄 Solución 01](./Soluciones_Pegaso.md)|
+|02|El laboratorio|[📁 Laboratorio 02](./lab-02.zip)|[📄 Solución 02](./Soluciones_Pegaso.md)|
+|03|Respuesta en vivo|[📁 Laboratorio 03](./lab-03.zip)|[📄 Solución 03](./Soluciones_Pegaso.md)|
+|04|Adquisición|[📁 Laboratorio 04](./lab-04.zip)|[📄 Solución 04](./Soluciones_Pegaso.md)|
+|05|ext4 a fondo|[📁 Laboratorio 05](./lab-05.zip)|[📄 Solución 05](./Soluciones_Pegaso.md)|
+|06|XFS y LVM|[📁 Laboratorio 06](./lab-06.zip)|[📄 Solución 06](./Soluciones_Pegaso.md)|
+|07|Borrados, diario y línea temporal|[📁 Laboratorio 07](./lab-07.zip)|[📄 Solución 07](./Soluciones_Pegaso.md)|
+|08|syslog y rsyslog|[📁 Laboratorio 08](./lab-08.zip)|[📄 Solución 08](./Soluciones_Pegaso.md)|
+|09|journald|[📁 Laboratorio 09](./lab-09.zip)|[📄 Solución 09](./Soluciones_Pegaso.md)|
+|10|Inicios de sesión|[📁 Laboratorio 10](./lab-10.zip)|[📄 Solución 10](./Soluciones_Pegaso.md)|
+|11|auditd|[📁 Laboratorio 11](./lab-11.zip)|[📄 Solución 11](./Soluciones_Pegaso.md)|
+|12|Historiales y artefactos de usuario|[📁 Laboratorio 12](./lab-12.zip)|[📄 Solución 12](./Soluciones_Pegaso.md)|
+|13|SSH a fondo|[📁 Laboratorio 13](./lab-13.zip)|[📄 Solución 13](./Soluciones_Pegaso.md)|
+|14|La puerta web|[📁 Laboratorio 14](./lab-14.zip)|[📄 Solución 14](./Soluciones_Pegaso.md)|
+|15|Escalada de privilegios e integridad|[📁 Laboratorio 15](./lab-15.zip)|[📄 Solución 15](./Soluciones_Pegaso.md)|
+|16|Persistencia|[📁 Laboratorio 16](./lab-16.zip)|[📄 Solución 16](./Soluciones_Pegaso.md)|
+|17|Rootkits|[📁 Laboratorio 17](./lab-17.zip)|[📄 Solución 17](./Soluciones_Pegaso.md)|
+|18|Contenedores|[📁 Laboratorio 18](./lab-18.zip)|[📄 Solución 18](./Soluciones_Pegaso.md)|
+|19|La base de datos del MES y las copias que no se dejaron borrar|[📁 Laboratorio 19](./lab-19.zip)|[📄 Solución 19](./Soluciones_Pegaso.md)|
+|20|Antiforense|[📁 Laboratorio 20](./lab-20.zip)|[📄 Solución 20](./Soluciones_Pegaso.md)|
+|21|La memoria con Volatility 3|[📁 Laboratorio 21](./lab-21.zip)|[📄 Solución 21](./Soluciones_Pegaso.md)|
+|22|La red|[📁 Laboratorio 22](./lab-22.zip)|[📄 Solución 22](./Soluciones_Pegaso.md)|
+|23|La supertimeline|[📁 Laboratorio 23](./lab-23.zip)|[📄 Solución 23](./Soluciones_Pegaso.md)|
+|24|El informe|[📁 Laboratorio 24](./lab-24.zip)|[📄 Solución 24](./Soluciones_Pegaso.md)|
+|25|Caso final|[📁 Laboratorio 25](./lab-25.zip)|[📄 Solución 25](./Soluciones_Pegaso.md)|
 
-También puedes descargar todos los laboratorios en un único fichero,
-[Pegaso\_laboratorios.zip](./Pegaso_laboratorios.zip), y todas las
-soluciones en una sola página,
-[Soluciones\_laboratorios\_Pegaso.md](./Soluciones_laboratorios_Pegaso.md).
 
 \---
 
