@@ -10,7 +10,6 @@
 !\[Nivel](https://img.shields.io/badge/Nivel-Iniciación%20a%20Avanzado-orange)
 !\[Idioma](https://img.shields.io/badge/Idioma-Español-red)
 
-\---
 
 ## 📖 Acerca del libro
 
