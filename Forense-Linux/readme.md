@@ -1,4 +1,4 @@
-## 🧪 Forense Linux
+# 🧪 Forense Linux
 
 Enlace al libro: https://goo.su/qSdaC5
 
@@ -29,32 +29,27 @@ Cada herramienta que se liste a continuación estará acompañada, cuando corres
 
 Esta sección se irá ampliando y actualizando conforme evolucione el contenido del libro y las técnicas forenses en entornos Linux.
 
+---
 
+## 🔍 linux_triage.sh
 
-# Linux Forensic Triage
-**DFIR Live Response Script – Usage Guide**
+**Triaje forense en vivo**
 
-
-
-## Descripción
+### Descripción
 
 `linux_triage.sh` es un **script de triaje forense para sistemas Linux** diseñado para **respuestas rápidas ante incidentes de seguridad**.  
 Permite recoger evidencia relevante en sistemas en funcionamiento (*live response*), de forma **estructurada, trazable y con control de integridad**.
 
 Este script está pensado como **primera acción DFIR**, no como sustituto de un análisis forense completo.
 
-
-
-## Objetivos del triaje
+### Objetivos del triaje
 
 - Obtener una **visión rápida del estado del sistema**
 - Identificar **indicadores tempranos de compromiso (IOCs)**
 - Preservar evidencia para análisis posterior
 - Facilitar decisiones rápidas en fases iniciales del incidente
 
-
-
-## Requisitos
+### Requisitos
 
 - Sistema Linux (probado en Debian/Ubuntu/RHEL/Rocky/Alma)
 - Shell: `bash`
@@ -63,29 +58,34 @@ Este script está pensado como **primera acción DFIR**, no como sustituto de un
 
 > No requiere instalación de dependencias externas.
 
-
-
-## Advertencia importante
+### Advertencia importante
 
 **La ejecución en vivo modifica el sistema** (lecturas, procesos, accesos a disco).  
 Esto es inherente al *live response* y debe documentarse correctamente.
 
+### Uso
 
+Clona el repositorio y ejecuta el script:
 
-## Instalación
+```bash
+git clone --depth 1 https://github.com/RaulRenales-es/Libros.git
+cd Libros/Forense-Linux
+sudo bash linux_triage.sh
+```
 
-Clona el repositorio o copia el script:
+El resultado se guarda en `/tmp`. Para usar otra ubicación, indica `OUT_BASE`:
 
-git clone https://github.com/<usuario>/dfir-linux-toolkit.git
+```bash
+sudo OUT_BASE=/ruta/salida bash linux_triage.sh
+```
 
 ---
 
-# DFIR Timeline Generator (Linux)
-**timeline.sh – Forensic Timeline Creation**
+## 🕒 timeline.sh
 
+**Generación de líneas temporales**
 
-
-## Descripción
+### Descripción
 
 `timeline.sh` es un **script de generación de timelines forenses para sistemas Linux**, diseñado para **análisis post-triaje** dentro de procesos de **Digital Forensics & Incident Response (DFIR)**.
 
@@ -93,18 +93,14 @@ Su objetivo es **correlacionar eventos en el tiempo** (filesystem, logs, proceso
 
 El script genera un **timeline unificado en formato CSV**, fácil de analizar con herramientas estándar (Excel, Timesketch, Splunk, Elastic, etc.).
 
-
-
-## Objetivos del timeline
+### Objetivos del timeline
 
 - Reconstruir cronológicamente la actividad del sistema
 - Correlacionar artefactos procedentes del triaje forense
 - Identificar **patrones de ataque**, persistencia y movimientos laterales
 - Apoyar la toma de decisiones durante la investigación
 
-
-
-## Requisitos
+### Requisitos
 
 - Sistema Linux
 - `bash`
@@ -120,24 +116,28 @@ El script genera un **timeline unificado en formato CSV**, fácil de analizar co
 
 > No requiere dependencias externas.
 
+### Advertencia importante
 
-
-## Advertencia importante
-
-**El timeline no indicated causalidad ni culpabilidad**, únicamente correlación temporal.  
+**El timeline no indica causalidad ni culpabilidad**, únicamente correlación temporal.  
 Debe interpretarse siempre junto con otras evidencias DFIR.
 
+### Uso
 
+Desde la carpeta `Forense-Linux`:
 
-## Instalación
+```bash
+sudo bash timeline.sh
+```
 
-Ubicar el script dentro del repositorio DFIR:
+El CSV se guarda en `./timeline_output`. Por defecto recoge los ficheros modificados en los últimos 7 días; cambia el intervalo con `MAX_DAYS`:
 
-chmod +x timeline.sh
+```bash
+sudo MAX_DAYS=30 bash timeline.sh
+```
 
 ---
 
-# acquire_disk_memory.sh
+## 💾 acquire_disk_memory.sh
 
 Script de **adquisición forense primaria** para sistemas GNU/Linux que permite realizar:
 
@@ -150,7 +150,7 @@ Este script está diseñado como herramienta de apoyo al libro **Forense Linux**
 
 ---
 
-## 🎯 Objetivo forense
+### 🎯 Objetivo forense
 
 El propósito de este script es **preservar evidencias digitales** minimizando la alteración del sistema y generando artefactos verificables que puedan ser utilizados en:
 
@@ -166,7 +166,7 @@ La adquisición se realiza siguiendo un enfoque **best effort**, priorizando:
 
 ---
 
-## ⚙️ Funcionalidades principales
+### ⚙️ Funcionalidades principales
 
 - Adquisición completa de dispositivos de bloque (`dd` bit a bit)
 - Registro de:
@@ -179,14 +179,14 @@ La adquisición se realiza siguiendo un enfoque **best effort**, priorizando:
 
 ---
 
-## 📋 Requisitos
+### 📋 Requisitos
 
-### Generales
+#### Generales
 - Ejecución como **root**
 - Sistema GNU/Linux
 - Espacio suficiente en el directorio de salida
 
-### Comandos requeridos
+#### Comandos requeridos
 - `dd`
 - `sha256sum`
 - `lsblk`
@@ -194,13 +194,19 @@ La adquisición se realiza siguiendo un enfoque **best effort**, priorizando:
 - `insmod` (solo si se captura memoria)
 - `lsmod` (solo si se captura memoria)
 
-### Captura de memoria
+#### Captura de memoria
 - Módulo **LiME (`lime.ko`)** compilado para el kernel en ejecución
 
 ---
 
-## 🚀 Uso
+### 🚀 Uso
 
-sudo ./acquire_disk_memory.sh --disk /dev/sdX --out /ruta/salida
+```bash
+sudo bash acquire_disk_memory.sh --disk /dev/sdX --out /ruta/salida
+```
 
+Para capturar también la memoria con LiME:
 
+```bash
+sudo bash acquire_disk_memory.sh --disk /dev/sdX --out /ruta/salida --memory --lime-module /ruta/lime.ko
+```
