@@ -1,4 +1,4 @@
-# 📚 Scripts oficiales de libros publicados en Amazon por Raul Renales Agüero (https://goo.su/O9beOza)
+# 📚 Scripts oficiales de libros publicados en Amazon y Google Books por Raul Renales Agüero (https://goo.su/O9beOza)
 
 Este repositorio recopila los **scripts, ejemplos prácticos y recursos técnicos** que acompañan a mis libros publicados en **Amazon**.  
 El objetivo es ofrecer al lector un **entorno reproducible, verificable y ampliable** para experimentar con los conceptos explicados en cada obra.
