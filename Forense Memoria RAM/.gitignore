@@ -1,0 +1,6 @@
+ES/evidencia/
+EN/evidence/
+__pycache__/
+LINUX/*.raw
+LINUX/salida/
+LINUX/output/
