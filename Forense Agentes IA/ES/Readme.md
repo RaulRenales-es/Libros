@@ -1,4 +1,5 @@
 Laboratorios de «Forense de agentes y sistemas de IA»
+
 Código de los 13 laboratorios del libro Forense de agentes y sistemas de IA. Reconstruir qué hizo una máquina, quién lo autorizó y qué se puede demostrar, de Raúl Renales Agüero.
 Todos trabajan sobre un mismo caso, el expediente Aldaba: un agente de IA del departamento de Compras cambia la cuenta bancaria de un proveedor y el dinero acaba en otro sitio. Tu trabajo es averiguar qué hizo el agente, quién lo autorizó y qué se puede demostrar.
 > **El caso es ficticio y los registros son sintéticos.** Los genera un programa, no un modelo de IA real, y su formato no es el de ningún producto comercial. Sirven para practicar el método, no para sacar conclusiones sobre un producto.
