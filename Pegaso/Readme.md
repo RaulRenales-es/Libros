@@ -34,7 +34,7 @@ mitad del ataque para complicar las cosas.
 No se trata únicamente de aprender a utilizar herramientas forenses,
 sino de aprender a pensar como un investigador.
 
-\---
+---
 
 ## 🎯 Objetivos de aprendizaje
 
@@ -50,7 +50,7 @@ sino de aprender a pensar como un investigador.
 * Verificar la integridad de los ficheros mediante hashes.
 * Documentar hallazgos y elaborar conclusiones justificadas.
 
-\---
+---
 
 ## 📂 Acceso a los laboratorios
 
@@ -59,34 +59,34 @@ solución comentada independiente.
 
 |Laboratorio|Tema|Acceso a los recursos|Solución|
 |:-:|-|-|-|
-|01|Método antes que comandos|[📁 Laboratorio 01](./lab-01.zip)|[📄 Solución 01](./Soluciones_Pegaso.md)|
-|02|El laboratorio|[📁 Laboratorio 02](./lab-02.zip)|[📄 Solución 02](./Soluciones_Pegaso.md)|
-|03|Respuesta en vivo|[📁 Laboratorio 03](./lab-03.zip)|[📄 Solución 03](./Soluciones_Pegaso.md)|
-|04|Adquisición|[📁 Laboratorio 04](./lab-04.zip)|[📄 Solución 04](./Soluciones_Pegaso.md)|
-|05|ext4 a fondo|[📁 Laboratorio 05](./lab-05.zip)|[📄 Solución 05](./Soluciones_Pegaso.md)|
-|06|XFS y LVM|[📁 Laboratorio 06](./lab-06.zip)|[📄 Solución 06](./Soluciones_Pegaso.md)|
-|07|Borrados, diario y línea temporal|[📁 Laboratorio 07](./lab-07.zip)|[📄 Solución 07](./Soluciones_Pegaso.md)|
-|08|syslog y rsyslog|[📁 Laboratorio 08](./lab-08.zip)|[📄 Solución 08](./Soluciones_Pegaso.md)|
-|09|journald|[📁 Laboratorio 09](./lab-09.zip)|[📄 Solución 09](./Soluciones_Pegaso.md)|
-|10|Inicios de sesión|[📁 Laboratorio 10](./lab-10.zip)|[📄 Solución 10](./Soluciones_Pegaso.md)|
-|11|auditd|[📁 Laboratorio 11](./lab-11.zip)|[📄 Solución 11](./Soluciones_Pegaso.md)|
-|12|Historiales y artefactos de usuario|[📁 Laboratorio 12](./lab-12.zip)|[📄 Solución 12](./Soluciones_Pegaso.md)|
-|13|SSH a fondo|[📁 Laboratorio 13](./lab-13.zip)|[📄 Solución 13](./Soluciones_Pegaso.md)|
-|14|La puerta web|[📁 Laboratorio 14](./lab-14.zip)|[📄 Solución 14](./Soluciones_Pegaso.md)|
-|15|Escalada de privilegios e integridad|[📁 Laboratorio 15](./lab-15.zip)|[📄 Solución 15](./Soluciones_Pegaso.md)|
-|16|Persistencia|[📁 Laboratorio 16](./lab-16.zip)|[📄 Solución 16](./Soluciones_Pegaso.md)|
-|17|Rootkits|[📁 Laboratorio 17](./lab-17.zip)|[📄 Solución 17](./Soluciones_Pegaso.md)|
-|18|Contenedores|[📁 Laboratorio 18](./lab-18.zip)|[📄 Solución 18](./Soluciones_Pegaso.md)|
-|19|La base de datos del MES y las copias que no se dejaron borrar|[📁 Laboratorio 19](./lab-19.zip)|[📄 Solución 19](./Soluciones_Pegaso.md)|
-|20|Antiforense|[📁 Laboratorio 20](./lab-20.zip)|[📄 Solución 20](./Soluciones_Pegaso.md)|
-|21|La memoria con Volatility 3|[📁 Laboratorio 21](./lab-21.zip)|[📄 Solución 21](./Soluciones_Pegaso.md)|
-|22|La red|[📁 Laboratorio 22](./lab-22.zip)|[📄 Solución 22](./Soluciones_Pegaso.md)|
-|23|La supertimeline|[📁 Laboratorio 23](./lab-23.zip)|[📄 Solución 23](./Soluciones_Pegaso.md)|
-|24|El informe|[📁 Laboratorio 24](./lab-24.zip)|[📄 Solución 24](./Soluciones_Pegaso.md)|
-|25|Caso final|[📁 Laboratorio 25](./lab-25.zip)|[📄 Solución 25](./Soluciones_Pegaso.md)|
+|01|Método antes que comandos|[📁 Laboratorio 01](./lab-01.zip)|[📄 Solución 01](./Soluciones_Pegaso.md#laboratorio-01-ordenar-la-recogida-y-auditar-un-registro-de-actuaciones)|
+|02|El laboratorio|[📁 Laboratorio 02](./lab-02.zip)|[📄 Solución 02](./Soluciones_Pegaso.md#laboratorio-02-verificar-y-montar-una-imagen)|
+|03|Respuesta en vivo|[📁 Laboratorio 03](./lab-03.zip)|[📄 Solución 03](./Soluciones_Pegaso.md#laboratorio-03-el-impostor-en-proc)|
+|04|Adquisición|[📁 Laboratorio 04](./lab-04.zip)|[📄 Solución 04](./Soluciones_Pegaso.md#laboratorio-04-leer-los-registros-de-adquisición)|
+|05|ext4 a fondo|[📁 Laboratorio 05](./lab-05.zip)|[📄 Solución 05](./Soluciones_Pegaso.md#laboratorio-05-leer-inodos-de-ext4)|
+|06|XFS y LVM|[📁 Laboratorio 06](./lab-06.zip)|[📄 Solución 06](./Soluciones_Pegaso.md#laboratorio-06-la-historia-de-un-grupo-de-volúmenes)|
+|07|Borrados, diario y línea temporal|[📁 Laboratorio 07](./lab-07.zip)|[📄 Solución 07](./Soluciones_Pegaso.md#laboratorio-07-la-línea-temporal-de-srv-portal)|
+|08|syslog y rsyslog|[📁 Laboratorio 08](./lab-08.zip)|[📄 Solución 08](./Soluciones_Pegaso.md#laboratorio-08-tres-servidores-dos-zonas-y-un-cambio-de-hora)|
+|09|journald|[📁 Laboratorio 09](./lab-09.zip)|[📄 Solución 09](./Soluciones_Pegaso.md#laboratorio-09-campos-de-confianza-y-una-rotación-sospechosa)|
+|10|Inicios de sesión|[📁 Laboratorio 10](./lab-10.zip)|[📄 Solución 10](./Soluciones_Pegaso.md#laboratorio-10-tres-versiones-de-la-misma-noche)|
+|11|auditd|[📁 Laboratorio 11](./lab-11.zip)|[📄 Solución 11](./Soluciones_Pegaso.md#laboratorio-11-la-sesión-3911)|
+|12|Historiales y artefactos de usuario|[📁 Laboratorio 12](./lab-12.zip)|[📄 Solución 12](./Soluciones_Pegaso.md#laboratorio-12-el-historial-de-deploy-en-srv-portal)|
+|13|SSH a fondo|[📁 Laboratorio 13](./lab-13.zip)|[📄 Solución 13](./Soluciones_Pegaso.md#laboratorio-13-huellas-y-destinos)|
+|14|La puerta web|[📁 Laboratorio 14](./lab-14.zip)|[📄 Solución 14](./Soluciones_Pegaso.md#laboratorio-14-el-registro-de-accesos-del-viernes)|
+|15|Escalada de privilegios e integridad|[📁 Laboratorio 15](./lab-15.zip)|[📄 Solución 15](./Soluciones_Pegaso.md#laboratorio-15-lo-que-el-atacante-tocó-y-lo-que-no)|
+|16|Persistencia|[📁 Laboratorio 16](./lab-16.zip)|[📄 Solución 16](./Soluciones_Pegaso.md#laboratorio-16-separar-el-grano-de-la-paja-en-etcsystemd)|
+|17|Rootkits|[📁 Laboratorio 17](./lab-17.zip)|[📄 Solución 17](./Soluciones_Pegaso.md#laboratorio-17-usuario-o-núcleo)|
+|18|Contenedores|[📁 Laboratorio 18](./lab-18.zip)|[📄 Solución 18](./Soluciones_Pegaso.md#laboratorio-18-reconstruir-un-contenedor-que-se-borró)|
+|19|La base de datos del MES y las copias que no se dejaron borrar|[📁 Laboratorio 19](./lab-19.zip)|[📄 Solución 19](./Soluciones_Pegaso.md#laboratorio-19-el-registro-el-wal-y-las-tuplas-muertas)|
+|20|Antiforense|[📁 Laboratorio 20](./lab-20.zip)|[📄 Solución 20](./Soluciones_Pegaso.md#laboratorio-20-diez-anomalías)|
+|21|La memoria con Volatility 3|[📁 Laboratorio 21](./lab-21.zip)|[📄 Solución 21](./Soluciones_Pegaso.md#laboratorio-21-la-memoria-de-srv-portal)|
+|22|La red|[📁 Laboratorio 22](./lab-22.zip)|[📄 Solución 22](./Soluciones_Pegaso.md#laboratorio-22-balizas-y-subidas)|
+|23|La supertimeline|[📁 Laboratorio 23](./lab-23.zip)|[📄 Solución 23](./Soluciones_Pegaso.md#laboratorio-23-cinco-fuentes-tres-zonas)|
+|24|El informe|[📁 Laboratorio 24](./lab-24.zip)|[📄 Solución 24](./Soluciones_Pegaso.md#laboratorio-24-corrige-este-informe)|
+|25|Caso final|[📁 Laboratorio 25](./lab-25.zip)|[📄 Solución 25](./Soluciones_Pegaso.md#laboratorio-25-caso-final-frenos-y-ejes-del-jalón)|
 
 
-\---
+---
 
 ## 📦 Contenido de los laboratorios
 
@@ -99,10 +99,10 @@ Cada ZIP contiene una carpeta `lab-XX` con:
 |Ficheros .txt|Registros y salidas de herramientas en texto plano.|
 |Ficheros .csv|Resultados tabulares, como las salidas de Volatility 3 o los inventarios.|
 
-La solución comentada de cada laboratorio está fuera del ZIP, en su
-fichero `solucionario\_lab-XX.md`.
+Las soluciones comentadas de los 25 laboratorios están fuera de los ZIP,
+en el fichero [`Soluciones_Pegaso.md`](./Soluciones_Pegaso.md).
 
-\---
+---
 
 ## 🔬 Exportaciones, no evidencias originales
 
@@ -137,13 +137,13 @@ sistemas automatizados, sin acceso directo a las evidencias originales.
 Esta metodología permite centrar el aprendizaje en la interpretación,
 la correlación y el razonamiento forense.
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > Las exportaciones son resultados derivados de las evidencias originales.
 > Su análisis no sustituye completamente al examen de dichas evidencias
 > y puede estar condicionado por las capacidades y limitaciones de las
 > herramientas utilizadas para generarlas.
 
-\---
+---
 
 ## 🛡️ Integridad y trazabilidad
 
@@ -162,25 +162,25 @@ laboratorio.
 
 ```bash
 cd lab-05
-sha256sum L05\_\*
+sha256sum *.txt
 ```
 
 ### Verificación desde Windows con PowerShell
 
 ```powershell
-Get-FileHash -Path ".\\L05\_01\_inodo\_var\_tmp\_font\_unix\_kworkerd.txt" -Algorithm SHA256
+Get-FileHash -Path ".\01_inodo_var_tmp_font_unix_kworkerd.txt" -Algorithm SHA256
 ```
 
 ### Verificación desde Windows con CertUtil
 
 ```cmd
-certutil -hashfile L05\_01\_inodo\_var\_tmp\_font\_unix\_kworkerd.txt SHA256
+certutil -hashfile 01_inodo_var_tmp_font_unix_kworkerd.txt SHA256
 ```
 
 El resultado obtenido debe compararse con el valor SHA-256 registrado
 en el manifiesto correspondiente.
 
-> \[!WARNING]
+> [!WARNING]
 > Si los valores no coinciden, no continúes con el análisis hasta
 > determinar el motivo de la discrepancia. Descarga nuevamente el
 > fichero y repite la verificación.
@@ -190,7 +190,7 @@ respecto al valor de referencia, pero no demuestra por sí sola la
 autenticidad de la evidencia original ni garantiza la corrección
 del procesamiento realizado.
 
-\---
+---
 
 ## 🏷️ Nomenclatura de los ficheros
 
@@ -198,23 +198,22 @@ Los ficheros utilizan una nomenclatura común que facilita su
 identificación y trazabilidad:
 
 ```text
-LXX\_NN\_descripcion.ext
+NN_descripcion.ext
 ```
 
 Ejemplo:
 
 ```text
-L05\_01\_inodo\_var\_tmp\_font\_unix\_kworkerd.txt
+01_inodo_var_tmp_font_unix_kworkerd.txt
 ```
 
 |Elemento|Significado|
 |-|-|
-|L05|Laboratorio número 5.|
 |01|Orden del fichero dentro del laboratorio (el mismo en que lo cita el enunciado).|
-|inodo\_var\_tmp\_font\_unix\_kworkerd|Artefacto o fuente: aquí, el inodo de `/var/tmp/.font-unix/kworkerd`.|
+|inodo_var_tmp_font_unix_kworkerd|Artefacto o fuente: aquí, el inodo de `/var/tmp/.font-unix/kworkerd`.|
 |.txt|Formato del fichero.|
 
-\---
+---
 
 ## ⏱️ Zonas horarias
 
@@ -225,7 +224,7 @@ PostgreSQL). El enunciado de cada laboratorio indica la zona de cada
 fuente. Trabaja con tu estación en UTC (`export TZ=UTC`) y documenta
 siempre la conversión que apliques.
 
-\---
+---
 
 ## 🧰 Entorno de trabajo recomendado
 
@@ -256,7 +255,7 @@ No es necesario instalar todas las herramientas para completar los
 laboratorios. Cada capítulo del libro proporciona las indicaciones
 correspondientes.
 
-\---
+---
 
 ## 🧭 Metodología de resolución
 
@@ -287,7 +286,7 @@ de tu investigación:
 Diferencia siempre entre los hechos observados, las inferencias
 realizadas y las hipótesis pendientes de confirmar.
 
-\---
+---
 
 ## 🧪 Para practicar
 
@@ -310,7 +309,7 @@ Estas actividades te ayudarán a comprender:
 Utiliza máquinas virtuales desechables, con instantáneas, y nunca
 pruebes técnicas sobre sistemas de terceros sin autorización.
 
-\---
+---
 
 ## 📥 Descarga de los recursos
 
@@ -335,7 +334,7 @@ Repositorio oficial:
 
 https://github.com/RaulRenales-es/Libros/tree/main/Pegaso
 
-\---
+---
 
 ## ⚠️ Aviso sobre las soluciones
 
@@ -344,46 +343,46 @@ contrastar los resultados obtenidos durante el análisis.
 
 Sin embargo, te recomiendo seguir una regla sencilla:
 
-> \*\*No consultes la solución hasta haber escrito tus propias respuestas.\*\*
+> **No consultes la solución hasta haber escrito tus propias respuestas.**
 
 En este oficio, el valor no está únicamente en llegar a la respuesta
 correcta, sino en ser capaz de justificar con evidencias por qué
 esa respuesta es correcta.
 
-\---
+---
 
 ## 📊 Seguimiento del aprendizaje
 
 Utiliza esta lista como referencia para registrar tu progreso
 en una copia local del documento.
 
-* \[ ] Laboratorio 01. Método antes que comandos
-* \[ ] Laboratorio 02. El laboratorio
-* \[ ] Laboratorio 03. Respuesta en vivo
-* \[ ] Laboratorio 04. Adquisición
-* \[ ] Laboratorio 05. ext4 a fondo
-* \[ ] Laboratorio 06. XFS y LVM
-* \[ ] Laboratorio 07. Borrados, diario y línea temporal
-* \[ ] Laboratorio 08. syslog y rsyslog
-* \[ ] Laboratorio 09. journald
-* \[ ] Laboratorio 10. Inicios de sesión
-* \[ ] Laboratorio 11. auditd
-* \[ ] Laboratorio 12. Historiales y artefactos de usuario
-* \[ ] Laboratorio 13. SSH a fondo
-* \[ ] Laboratorio 14. La puerta web
-* \[ ] Laboratorio 15. Escalada de privilegios e integridad
-* \[ ] Laboratorio 16. Persistencia
-* \[ ] Laboratorio 17. Rootkits
-* \[ ] Laboratorio 18. Contenedores
-* \[ ] Laboratorio 19. La base de datos del MES y las copias que no se dejaron borrar
-* \[ ] Laboratorio 20. Antiforense
-* \[ ] Laboratorio 21. La memoria con Volatility 3
-* \[ ] Laboratorio 22. La red
-* \[ ] Laboratorio 23. La supertimeline
-* \[ ] Laboratorio 24. El informe
-* \[ ] Laboratorio 25. Caso final
+* [ ] Laboratorio 01. Método antes que comandos
+* [ ] Laboratorio 02. El laboratorio
+* [ ] Laboratorio 03. Respuesta en vivo
+* [ ] Laboratorio 04. Adquisición
+* [ ] Laboratorio 05. ext4 a fondo
+* [ ] Laboratorio 06. XFS y LVM
+* [ ] Laboratorio 07. Borrados, diario y línea temporal
+* [ ] Laboratorio 08. syslog y rsyslog
+* [ ] Laboratorio 09. journald
+* [ ] Laboratorio 10. Inicios de sesión
+* [ ] Laboratorio 11. auditd
+* [ ] Laboratorio 12. Historiales y artefactos de usuario
+* [ ] Laboratorio 13. SSH a fondo
+* [ ] Laboratorio 14. La puerta web
+* [ ] Laboratorio 15. Escalada de privilegios e integridad
+* [ ] Laboratorio 16. Persistencia
+* [ ] Laboratorio 17. Rootkits
+* [ ] Laboratorio 18. Contenedores
+* [ ] Laboratorio 19. La base de datos del MES y las copias que no se dejaron borrar
+* [ ] Laboratorio 20. Antiforense
+* [ ] Laboratorio 21. La memoria con Volatility 3
+* [ ] Laboratorio 22. La red
+* [ ] Laboratorio 23. La supertimeline
+* [ ] Laboratorio 24. El informe
+* [ ] Laboratorio 25. Caso final
 
-\---
+---
 
 ## 🎓 Finalidad educativa
 
@@ -395,7 +394,7 @@ El caso Pegaso es un escenario ficticio: las empresas, las personas,
 las direcciones IP (rangos reservados para documentación), los dominios
 (`.example`), las claves y los hashes son inventados.
 
-\---
+---
 
 ## 🐛 Erratas y sugerencias
 
@@ -408,7 +407,7 @@ comunicarlos mediante el apartado de incidencias del repositorio.
 Para facilitar su resolución, indica el número de laboratorio,
 el fichero afectado y una descripción detallada del problema.
 
-\---
+---
 
 ## 👤 Sobre el autor
 
@@ -420,7 +419,7 @@ forense, respuesta a incidentes, operaciones de seguridad y formación.
 * GitHub: [RaulRenales-es](https://github.com/RaulRenales-es)
 * Autor de FORENSE WINDOWS A FONDO y FORENSE LINUX A FONDO.
 
-\---
+---
 
 ## © Derechos de autor
 
@@ -432,7 +431,7 @@ La disponibilidad pública de estos materiales no implica una cesión
 de los derechos de propiedad intelectual. Su utilización estará
 sujeta a las condiciones de licencia aplicables.
 
-\---
+---
 
 **25 laboratorios. Un caso. Cinco servidores. Una investigación.**
 
