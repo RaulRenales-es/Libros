@@ -129,11 +129,19 @@ Desde la carpeta `Forense-Linux`:
 sudo bash timeline.sh
 ```
 
-El CSV se guarda en `./timeline_output`. Por defecto recoge los ficheros modificados en los últimos 7 días; cambia el intervalo con `MAX_DAYS`:
+El CSV se guarda en `./timeline_output`, ordenado y con las horas en UTC. Por defecto recoge los ficheros modificados y el journal de los últimos 7 días; cambia el intervalo con `MAX_DAYS`:
 
 ```bash
 sudo MAX_DAYS=30 bash timeline.sh
 ```
+
+Para analizar la imagen montada de otro equipo, indica su raíz y la zona horaria de sus logs:
+
+```bash
+sudo LOG_TZ=Europe/Madrid bash timeline.sh /mnt/evidencia
+```
+
+En ese caso se omiten los procesos, porque serían los de tu estación de análisis. Consulta todas las opciones con `bash timeline.sh --help`.
 
 ---
 
