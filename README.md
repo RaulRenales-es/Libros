@@ -4,8 +4,8 @@
 
 **Scripts, evidencias y soluciones para practicar informática forense, respuesta a incidentes y seguridad de la IA.**
 
-[![Libros](https://img.shields.io/badge/Libros-7-8A2BE2)](#-libros-y-laboratorios)
-[![Laboratorios](https://img.shields.io/badge/Laboratorios-120-2EA44F)](#-libros-y-laboratorios)
+[![Libros](https://img.shields.io/badge/Libros-8-8A2BE2)](#-libros-y-laboratorios)
+[![Laboratorios](https://img.shields.io/badge/Laboratorios-138-2EA44F)](#-libros-y-laboratorios)
 [![Disciplina](https://img.shields.io/badge/Disciplina-DFIR-0A66C2)](#-libros-y-laboratorios)
 [![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%7C%20EN-E4572E)](#-english)
 [![Licencia](https://img.shields.io/badge/Licencia-GPL--3.0-blue?logo=gnu&logoColor=white)](LICENSE)
@@ -42,6 +42,7 @@ Elige tu libro y entra en su carpeta. Cada una tiene un `README` con el índice 
 | 🤖 | [**Forense de agentes y sistemas de IA**](Forense%20Agentes%20IA/) | Aldaba | 13 laboratorios en Python | ES · EN | [`Forense Agentes IA`](Forense%20Agentes%20IA/) |
 | 🧠 | [**Forense de memoria RAM**](Forense%20Memoria%20RAM/) | Salitre | 16 laboratorios: 15 en Python y 1 con Volatility 3 | ES · EN | [`Forense Memoria RAM`](Forense%20Memoria%20RAM/) |
 | 💬 | [**La IA como prueba**](Forense%20Plataformas%20IA/) | Celosía | 16 laboratorios en Python: ChatGPT, Claude, Copilot, Gemini y otras | ES · EN | [`Forense Plataformas IA`](Forense%20Plataformas%20IA/) |
+| 📲 | [**WhatsApp, Telegram y Signal como prueba**](Forense%20WhatsApp%20Telegram%20Signal/) | Azogue | 18 laboratorios en Python: chats, copias cifradas, capturas y notas de voz | ES · EN | [`Forense WhatsApp Telegram Signal`](Forense%20WhatsApp%20Telegram%20Signal/) |
 | 🧪 | [**Forense Linux**](Forense-Linux/) | | 3 scripts de Bash: adquisición, triaje y línea temporal | ES | [`Forense-Linux`](Forense-Linux/) |
 
 🛒 **¿Buscas los libros?** [Consulta todos los títulos](https://goo.su/O9beOza).
@@ -79,7 +80,7 @@ En Pegaso, los hashes están en `MANIFIESTO.txt`. En Windows, calcula los hashes
 </details>
 
 <details>
-<summary>🐍 <b>Libros con laboratorios en Python</b>: agentes de IA, memoria RAM y plataformas de IA</summary>
+<summary>🐍 <b>Libros con laboratorios en Python</b>: agentes de IA, memoria RAM, plataformas de IA y mensajería</summary>
 
 <br>
 
@@ -91,7 +92,7 @@ python crear_caso.py
 python lab01.py
 ```
 
-Para los otros libros, cambia la carpeta por `Forense Memoria RAM/ES` o `Forense Plataformas IA/ES`. En algunos sistemas, el comando es `python3`.
+Para los otros libros, cambia la carpeta por `Forense Memoria RAM/ES`, `Forense Plataformas IA/ES` o `Forense WhatsApp Telegram Signal/ES`. En algunos sistemas, el comando es `python3`.
 
 `crear_caso.py` contiene la solución: ejecútalo sin leerlo si quieres investigar sin pistas.
 
@@ -147,13 +148,14 @@ Las correcciones se publican aquí. Para recibirlas en tu copia, ejecuta `git pu
 
 ## 🌍 English
 
-Hands-on labs for the books by Raúl Renales Agüero on digital forensics, incident response and AI security. Three books are available in English:
+Hands-on labs for the books by Raúl Renales Agüero on digital forensics, incident response and AI security. Four books are available in English:
 
 | | Book | Labs | Folder |
 | :---: | :--- | :--- | :--- |
 | 🤖 | [**AI Agent and System Forensics**](Forense%20Agentes%20IA/EN/) | 13 Python labs | [`Forense Agentes IA/EN`](Forense%20Agentes%20IA/EN/) |
 | 🧠 | [**RAM Forensics**](Forense%20Memoria%20RAM/EN/) | 15 Python labs and 1 with Volatility 3 | [`Forense Memoria RAM/EN`](Forense%20Memoria%20RAM/EN/) |
 | 💬 | [**AI as Evidence**](Forense%20Plataformas%20IA/EN/) | 16 Python labs: ChatGPT, Claude, Copilot, Gemini and others | [`Forense Plataformas IA/EN`](Forense%20Plataformas%20IA/EN/) |
+| 📲 | [**WhatsApp, Telegram and Signal as Evidence**](Forense%20WhatsApp%20Telegram%20Signal/EN/) | 18 Python labs: chats, encrypted backups, screenshots and voice notes | [`Forense WhatsApp Telegram Signal/EN`](Forense%20WhatsApp%20Telegram%20Signal/EN/) |
 
 You need Python 3.10 or later. Run `make_case.py` first, then `lab01.py`. Only use these techniques on systems and data you are authorised to examine.
 
